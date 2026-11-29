@@ -16,6 +16,8 @@ Here are some ideas to get you started:
 -->
 <div align="center" style="display: flex; justify-content: center; align-items: center; gap: 30px;">
 
+  <img src="/JuniversChibi.png" width="200" />
+  
   <pre style="font-size: 12px; line-height: 1.2; text-align: left;">
           ██╗██╗   ██╗███╗   ██╗██╗██╗   ██╗███████╗██████╗ ███████╗
             ██║██║   ██║████╗  ██║██║██║   ██║██╔════╝██╔══██╗██╔════╝
@@ -24,8 +26,6 @@ Here are some ideas to get you started:
        ╚█████╔╝╚██████╔╝██║ ╚████║██║ ╚████╔╝ ███████╗██║  ██║███████║
         ╚════╝  ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═══╝  ╚══════╝╚═╝  ╚═╝╚══════╝
   </pre>
-
-  <img src="/JuniversChibi.png" width="200" />
 
 </div>
 
