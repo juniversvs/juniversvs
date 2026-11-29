@@ -42,11 +42,16 @@ Here are some ideas to get you started:
 
 <br>
 
-<p align="left">
-  <img src="junivers.png" />
-</p>
+<table>
+<tr>
+<td valign="top">
 
-```toml
+<img src="junivers.png" width="250">
+
+</td>
+<td valign="top">
+
+```java
 public class Junivers {
     String name = "junivers";
 
@@ -57,17 +62,15 @@ public class Junivers {
     }
 
     class Langs {
-        String fav = "java, MongoDB and more";
+        String fav = "Java, MongoDB and more";
         String mostUsed = "C#";
-    
     }
 
-    class interest {
-        String drink = "coffe";
-        String Sport = "basketball";
+    class Interest {
+        String drink = "coffee";
+        String sport = "basketball";
     }
 }
-```
 
 <br>
 
