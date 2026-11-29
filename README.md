@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <div align="center" style="position: relative; z-index: 1;">
-  <img src="/JuniversChibi.png" width="84" alt="cat icon"/>
+  <img src="/JuniversChibi.png" width="84" />
 </div>
 
 <div align="center">
@@ -25,23 +25,25 @@ Here are some ideas to get you started:
 <br>
 
 <div align="center">
-  <code>java</code> &nbsp; <code>go</code> &nbsp; <code>elixir</code> &nbsp; <code>C#</code> &nbsp; <code>mysql</code>
+  <code>java</code> &nbsp;  <code>C#</code> &nbsp; <code>mysql</code>
   <br>
-  &nbsp; <code>compilers</code>&nbsp; <code>p2p</code>&nbsp; <code>backend</code>
+  &nbsp; <code>compilers</code>&nbsp; <code>backend</code>
 </div>
 
 <br>
 
 <p align="center" style="max-width: 600px;">
-  enthusiast<br>
-  of reinventing<br>
-  the wheel
+  enthusiastic about
+  <br>
+  everything, especially 
+  <br>
+  technology <br>
 </p>
 
 <br>
 
 <p align="left">
-  <img src="junivers.png" width="70" alt="walking black cat"/>
+  <img src="junivers.png" />
 </p>
 
 ```toml
@@ -51,7 +53,7 @@ public class Junivers {
     class Self {
         int age = 19;
         String locale = "es_PE";
-        String comportamiento = "distraido, amigable y metiche"
+        String comportamiento = "distraido, amigable y metiche";
     }
 
     class Langs {
