@@ -14,13 +14,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<div align="center" style="position: relative; z-index: 1;">
+<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 30px;">
+
+  <pre style="font-size: 12px; line-height: 1.2; text-align: left;">
+██╗██╗   ██╗███╗   ██╗██╗██╗   ██╗███████╗██████╗ ███████╗
+██║██║   ██║████╗  ██║██║██║   ██║██╔════╝██╔══██╗██╔════╝
+██║██║   ██║██╔██╗ ██║██║██║   ██║█████╗  ██████╔╝███████╗
+██   ██║██║   ██║██║╚██╗██║██║╚██╗ ██╔╝██╔══╝  ██╔══██╗╚════██║
+╚█████╔╝╚██████╔╝██║ ╚████║██║ ╚████╔╝ ███████╗██║  ██║███████║
+ ╚════╝  ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═══╝  ╚══════╝╚═╝  ╚═╝╚══════╝
+  </pre>
+
   <img src="/JuniversChibi.png" width="200" />
+
 </div>
 
-<div align="center">
-  <h1>Junivers</h1>
-</div>
 
 <br>
 
