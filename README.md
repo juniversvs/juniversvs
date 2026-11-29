@@ -45,8 +45,9 @@ Here are some ideas to get you started:
 <table>
 <tr>
 <td valign="top">
-
-<img src="junivers.png" width="290" height="350">
+<p align="center">
+  <img src="junivers.png" alt="My character" width="400">
+</p>
 
 </td>
 <td valign="top">
