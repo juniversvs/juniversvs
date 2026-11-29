@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <div align="center" style="position: relative; z-index: 1;">
-  <img src="/JuniversChibi.png" width="84" />
+  <img src="/JuniversChibi.png" width="200" />
 </div>
 
 <div align="center">
