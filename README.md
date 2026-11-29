@@ -46,7 +46,7 @@ Here are some ideas to get you started:
 <tr>
 <td valign="top">
 
-<img src="junivers.png" width="250" height="250">
+<img src="junivers.png" width="290" height="350">
 
 </td>
 <td valign="top">
@@ -72,6 +72,7 @@ public class Junivers {
     }
 }
 ```
+</table>
 <br>
 
 <div align="center">
