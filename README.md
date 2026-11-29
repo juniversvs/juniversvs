@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 </div>
 
 <br>
-🛠️ Tech Stack
+<h2>🛠️ Tech Stack</h2>
 <br>
 
 <p align="center">
