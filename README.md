@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 <div align="center" style="display: flex; justify-content: center; align-items: center; gap: 30px;">
 
   <img src="/JuniversChibi.png" width="200" />
-  
+
   <pre style="font-size: 12px; line-height: 1.2; text-align: left;">
           ██╗██╗   ██╗███╗   ██╗██╗██╗   ██╗███████╗██████╗ ███████╗
             ██║██║   ██║████╗  ██║██║██║   ██║██╔════╝██╔══██╗██╔════╝
@@ -29,14 +29,15 @@ Here are some ideas to get you started:
 
 </div>
 
-
+<br>
+🛠️ Tech Stack
 <br>
 
-<div align="center">
-  <code>java</code> &nbsp;  <code>C#</code> &nbsp; <code>mysql</code>
-  <br>
-  &nbsp; <code>compilers</code>&nbsp; <code>backend</code>
-</div>
+<p align="center">
+    <a href="">
+        <img src="https://skillicons.dev/icons?i=git,cs,java,mysql,mongodb" />
+    </a>
+</p>
 
 <br>
 
