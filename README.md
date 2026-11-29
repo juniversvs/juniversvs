@@ -1,4 +1,4 @@
-## Hi there 👋
+## HolaMundo 😉 👋
 
 <!--
 **juniversvs/juniversvs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -40,9 +40,32 @@ Here are some ideas to get you started:
 
 <br>
 
-<p align="center">
+<p align="left">
   <img src="junivers.png" width="70" alt="walking black cat"/>
 </p>
+
+```toml
+public class Junivers {
+    String name = "junivers";
+
+    class Self {
+        int age = 19;
+        String locale = "es_PE";
+        String comportamiento = "distraido, amigable y metiche"
+    }
+
+    class Langs {
+        String fav = "java, MongoDB and more";
+        String mostUsed = "C#";
+    
+    }
+
+    class interest {
+        String drink = "coffe";
+        String Sport = "basketball";
+    }
+}
+```
 
 <br>
 
