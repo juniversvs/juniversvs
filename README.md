@@ -46,7 +46,7 @@ Here are some ideas to get you started:
 <tr>
 <td valign="top">
 
-<img src="junivers.png" width="250">
+<img src="junivers.png" width="250" height="250">
 
 </td>
 <td valign="top">
@@ -71,7 +71,7 @@ public class Junivers {
         String sport = "basketball";
     }
 }
-
+```
 <br>
 
 <div align="center">
